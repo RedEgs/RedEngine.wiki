@@ -9,6 +9,7 @@ As i said the engine isn't fully working and there's no official downloadable ex
 3. Make sure to `pip install` all the packages inside of requirements.txt (There may be some missing, if so slam it in the issues tracker if 
    you can be bothered).
 3. Run the 'engine_main.py' file, using python 3.13 (recommended version), or anything higher than 3.8
+
 If the engine runs without any errors, you're good to go and you can head to the tutorial/guide pages. If you get an error, head to the support section and if you're issue isn't there, add me on Discord and message me or file an issue [here](https://github.com/RedEgs/Cats-Citrus-Attack-TD/issues)
 
 # How well does it work?
